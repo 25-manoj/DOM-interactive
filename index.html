@@ -4,10 +4,26 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/style.css">
     <title>Vite App</title>
   </head>
   <body>
-    <div id="app"></div>
+    <div class="exercises">
+      <h2>Exercise 1</h2>
+      <p>1) Select, Read, and Update DOM
+        Content, Attributes, and Styles</p>
+    </div>
+    <div class="action">
+      <button class="btnTitle">Change title</button>
+      <button class="btnLink">Point Link to Docs</button>
+      <button class="btnHighlight">Highlight &gt; $50</button>
+    </div>
+    <div class="products" id="products">
+      <div class="item" data-price="59.00"><span>Mechanical keyboard</span><strong>$59.00</strong></div>
+      <div class="item" data-price="29.99"><span>USB-C Cable</span><strong>$29.99</strong></div>
+      <div class="item" data-price="99.00"><span>Noise-canceling Headphone</span><strong>$99.00</strong></div>
+      <div class="item" data-price="12.50"><span>Mouse pad</span><strong>$12.50</strong></div>
+    </div>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
